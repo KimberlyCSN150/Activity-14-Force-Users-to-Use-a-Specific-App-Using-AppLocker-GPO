@@ -1,0 +1,1 @@
+# Activity-14-Force-Users-to-Use-a-Specific-App-Using-AppLocker-GPO
